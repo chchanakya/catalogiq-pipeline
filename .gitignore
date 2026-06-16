@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# uv
+uv.lock
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Data (never commit raw data)
+data/
+*.jsonl
+*.parquet
+*.json.gz
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Delta
+_delta_log/
+
+# Airflow
+logs/
+airflow.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Session context (local only — not for version control)
+context.md
+
+# OS
+.DS_Store
+
