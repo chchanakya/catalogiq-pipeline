@@ -9,6 +9,7 @@ Format: `[version] — date — author — description`
 
 ### Added
 - Repository scaffold: `ingest/`, `enrich/`, `eval/`, `orchestration/`, `profiler/`, `tests/`, `docs/`
+- `docs/CatalogIQ_PRD.md` — full product requirements document covering problem statement, data sources, enrichment tasks, pipeline architecture, cost model, and scope boundaries
 - `pyproject.toml` with full dependency list (PySpark 3.5.3, Delta 3.2.1, Anthropic SDK, LangGraph, Pydantic v2, Airflow 2.9, etc.)
 - `.gitignore` covering Python artifacts, data files, Spark/Delta runtime files, secrets
 - `CLAUDE.md` — design rules and constraints for AI-assisted development sessions

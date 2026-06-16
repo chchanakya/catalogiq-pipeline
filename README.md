@@ -2,6 +2,8 @@
 
 Batch data pipeline for **CatalogIQ** — an AI-powered data enrichment and evaluation framework applied to scientific research paper metadata.
 
+> **New here?** Start with the [Product Requirements Document](docs/CatalogIQ_PRD.md) — it explains the problem this project solves, why each design decision was made, and the full scope of what's being built.
+
 Part of a 3-repo split:
 | Repo | Purpose |
 |---|---|
@@ -50,7 +52,7 @@ eval/             LangGraph eval graph, OpenAlex client, scoring, routing
 orchestration/    Airflow DAGs and sensors
 profiler/         Sparklens listener, LLM-interpreted profiler output
 tests/            Unit + integration tests
-docs/             Architecture diagrams, data flow diagrams
+docs/             PRD, architecture diagrams, data flow diagrams
 ```
 
 ---
@@ -140,7 +142,7 @@ Scale extrapolation (10K → 1M → 2.4M) is a first-class deliverable, document
 
 ## Architecture decisions
 
-See `CLAUDE.md` for the full set of design constraints. Key decisions:
+See [`docs/CatalogIQ_PRD.md`](docs/CatalogIQ_PRD.md) for the full product and design rationale. See `CLAUDE.md` for the condensed set of constraints used during development. Key decisions:
 
 - **Sequential pipeline stages** — ingest → enrich (staging) → eval → Delta/queue. Never interleaved. Keeps eval independently re-runnable.
 - **Prompt caching from day one** — static system prompt structured as cacheable prefix across all records and tasks. Required to hit the $40 budget.
